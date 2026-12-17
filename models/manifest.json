@@ -1,0 +1,49 @@
+{
+  "features": [
+    "e04_score",
+    "e04_rank",
+    "e05_score",
+    "e05_rank",
+    "e06_score",
+    "e06_rank",
+    "e07_score",
+    "e07_rank",
+    "mp_score",
+    "mp_rank",
+    "selector_count",
+    "rrf_score",
+    "base_rank",
+    "candidate_views",
+    "candidate_favorites",
+    "candidate_messages",
+    "candidate_unique_users",
+    "smoothed_message_conversion",
+    "user_viewed",
+    "user_previous_views",
+    "user_favorited",
+    "hours_since_user_event",
+    "user_history_missing",
+    "same_location",
+    "candidate_location"
+  ],
+  "categorical_features": [
+    "candidate_location"
+  ],
+  "early_targets": [
+    -194400000000,
+    -108000000000
+  ],
+  "trees": 45,
+  "seed": 42,
+  "model_parameters": {
+    "iterations": 500,
+    "learning_rate": 0.05,
+    "depth": 6,
+    "loss_function": "YetiRank",
+    "thread_count": 2,
+    "random_seed": 42,
+    "eval_metric": "NDCG:top=10",
+    "allow_writing_files": false
+  },
+  "sha256": "ff54d1a1517058c69ac4b1c3e3d7b605b55bc2d1aac56ff99f5ce32d2a895758"
+}

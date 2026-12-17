@@ -1,0 +1,14 @@
+{
+  "N_CANDIDATES": 100,
+  "schema_version": 1,
+  "minimum_index_depth": 200,
+  "rrf_k": 60,
+  "seed": 42,
+  "frozen_model": "models/catboost_ranker.cbm",
+  "frozen_manifest": "models/manifest.json",
+  "frozen_model_sha256": "ff54d1a1517058c69ac4b1c3e3d7b605b55bc2d1aac56ff99f5ce32d2a895758",
+  "reference_answer": "artifacts/final_original_terms/answer_corrected_main.csv",
+  "reference_sha256": "f59309a1e7f742db0525f4b8104923f0b097a122e819961287a1048a0a44dbb2",
+  "legacy_inference_cache": "artifacts/final_inference_20261216",
+  "legacy_candidate_signature": "17f09e5e244c4ef6"
+}

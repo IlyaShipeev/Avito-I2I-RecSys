@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+*.parquet
+artifacts/
+!artifacts/.gitkeep
+answer.csv
+# Submission files stay local until publication is explicitly approved.
+answer_*.csv
+*.duckdb
+*.duckdb.wal
+*.db
+*.tmp
+*.log
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/
